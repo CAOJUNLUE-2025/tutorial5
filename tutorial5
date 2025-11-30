@@ -1,0 +1,22 @@
+1. Statements
+
+a. float[] floatNums = new float[12];
+b. char[] aToE = {'A', 'B', 'C', 'D', 'E'};
+c. String[] studentNames = new String[100];
+d. int[][] table = new int[6][2];
+e. int[][] matrix = {{6, 9}, {2, 5}, {4, 6}};
+f. matrix[1][1] = 4; matrix[2][0] = 3; matrix[2][1] = 7;
+g. for (int i = 0; i < contact.length; i++) { System.out.println(contact[i]); }
+2. Corrected Statements
+
+a. String[] code = {"AAA", "AAB", "AAC", "AAD"};
+b. int[] num = new int[10]; int sum = 0; for(int k=0; k < num.length; k++) { sum += num[k]; }
+c. int[][] t = new int[3][3]; t[1][2] = 5;
+d. int i=4; int[] score = new int[5]; score[1] = 78; score[i] = 100;
+• 3. marks = [961, 31, 1, 31, 31]
+
+• 4. The code above counts "the".
+
+• 5. The code above displays reversed array/elements.
+
+• 6. The code above generates, converts, and displays the binary.
